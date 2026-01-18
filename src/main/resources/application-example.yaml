@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: APPLICATION-NAME
+  datasource:
+    url: CONNECTION_URL
+    username: DB_USERNAME
+    password: YOUR_PASSWORD
+  jackson:
+    mapper:
+      accept-case-insensitive-enums: true
+
+logging:
+  level:
+    org:
+      hibernate:
+        SQL: DEBUG
+        type:
+          descriptor:
+            sql:
+              BasicBinder: TRACE
+
+jwt:
+  base64-secret: YOUR_OWN_SECRET_BASE64_ENCODED
+  access-token-ttl-ms: TIME_IN_MILLISECONDS_FOR_ACCESS_TOKEN_VALIDITY

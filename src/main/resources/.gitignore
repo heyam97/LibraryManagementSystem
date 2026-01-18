@@ -1,0 +1,5 @@
+### Ignore application.yaml ###
+application.yaml
+
+### don't ignore application-example.yaml ###
+!application-example.yaml
